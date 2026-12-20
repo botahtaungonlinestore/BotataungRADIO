@@ -3,5 +3,5 @@
   "id": "notice_1",
   "title": "အသိပေးချက်",
   "message": "မြန်မာရေဒီယိုလိုင်းအသစ်များ ထပ်မံဖြည့်စွက်ထားပါသည်။ Refresh နှိပ်ပြီး နားထောင်နိုင်ပါပြီ။",
-  "dismissible": true
+  "dismissible": false
 }
