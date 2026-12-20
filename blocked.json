@@ -1,6 +1,6 @@
 {
   "app_enabled": true,
-  "blocked_versions": [],
+  "blocked_versions": ["1.0"],
   "blocked_devices": [],
-  "message": "ဗားရှင်းအသစ်ရယူရန် Botahtaung Online Store  သို့ ဆက်သွယ်ပါ။"
+  "message": "ဤဗားရှင်းကို ဆက်လက်အသုံးပြုခွင့် ပိတ်ထားပါသည်။ ဗားရှင်းအသစ်ရယူရန် Botahtaung Online Store (09889299474) သို့ ဆက်သွယ်ပါ။"
 }
